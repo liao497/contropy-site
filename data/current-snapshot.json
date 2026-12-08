@@ -2,8 +2,8 @@
   "schema_version": "snapshot-v1.0.0",
   "indicator_version": "indicator-v1.1.0",
   "model_version": "sector-swing-v1.1.0",
-  "report_date": "2026-12-08",
-  "as_of": "2026-12-08T22:13:37+08:00",
+  "report_date": "2026-12-09",
+  "as_of": "2026-12-09T04:45:41+08:00",
   "timezone": "Asia/Shanghai",
   "data_state": "partial",
   "metrics": [
@@ -21,7 +21,7 @@
       "yoy_period": null,
       "published_at": null,
       "available_at": "2026-12-08T15:05:00+08:00",
-      "retrieved_at": "2026-12-08T22:13:37+08:00",
+      "retrieved_at": "2026-12-09T04:45:41+08:00",
       "source_tier": "E3",
       "publisher": "乐咕乐股（AKShare采集）",
       "canonical_url": "https://legulegu.com/stockdata/market-activity",
@@ -32,7 +32,7 @@
       "interpretation_type": "none",
       "interpretation": null,
       "transform_formula": "原始市场活动计数",
-      "revision_id": "close-repair-2212"
+      "revision_id": "daily"
     },
     {
       "indicator_id": "M1-A03/04",
@@ -48,7 +48,7 @@
       "yoy_period": null,
       "published_at": null,
       "available_at": "2026-12-08T15:05:00+08:00",
-      "retrieved_at": "2026-12-08T22:13:37+08:00",
+      "retrieved_at": "2026-12-09T04:45:41+08:00",
       "source_tier": "E3",
       "publisher": "乐咕乐股（AKShare采集）",
       "canonical_url": "https://legulegu.com/stockdata/market-activity",
@@ -59,7 +59,7 @@
       "interpretation_type": "none",
       "interpretation": null,
       "transform_formula": "原始市场活动计数",
-      "revision_id": "close-repair-2212"
+      "revision_id": "daily"
     },
     {
       "indicator_id": "M1-A05/06/07",
@@ -75,7 +75,7 @@
       "yoy_period": null,
       "published_at": "2026-12-08T17:00:00+08:00",
       "available_at": "2026-12-08T17:00:00+08:00",
-      "retrieved_at": "2026-12-08T22:13:37+08:00",
+      "retrieved_at": "2026-12-09T04:45:41+08:00",
       "source_tier": "E1",
       "publisher": "上海证券交易所 / 深圳证券交易所",
       "canonical_url": "https://www.sse.com.cn/market/stockdata/overview/day/; https://www.szse.cn/market/overview/index.html",
@@ -86,7 +86,7 @@
       "interpretation_type": "none",
       "interpretation": null,
       "transform_formula": "上交所股票成交金额(亿元)+深交所股票成交金额(元)/1e8；暂不含北交所",
-      "revision_id": "close-repair-2212"
+      "revision_id": "daily"
     },
     {
       "indicator_id": "M1-A08",
@@ -102,7 +102,7 @@
       "yoy_period": null,
       "published_at": null,
       "available_at": "2026-12-08T15:05:00+08:00",
-      "retrieved_at": "2026-12-08T22:13:37+08:00",
+      "retrieved_at": "2026-12-09T04:45:41+08:00",
       "source_tier": "E3",
       "publisher": "新浪财经指数行情（AKShare采集）",
       "canonical_url": "https://finance.sina.com.cn/realstock/company/sh000300/nc.shtml; https://finance.sina.com.cn/realstock/company/sh000852/nc.shtml",
@@ -113,7 +113,7 @@
       "interpretation_type": "none",
       "interpretation": null,
       "transform_formula": "沪深300区间收益-中证1000区间收益；5/20交易日",
-      "revision_id": "close-repair-2212"
+      "revision_id": "daily"
     },
     {
       "indicator_id": "M1-A09",
@@ -129,7 +129,7 @@
       "yoy_period": null,
       "published_at": null,
       "available_at": "2026-12-08T15:05:00+08:00",
-      "retrieved_at": "2026-12-08T22:13:37+08:00",
+      "retrieved_at": "2026-12-09T04:45:41+08:00",
       "source_tier": "E3",
       "publisher": "国证指数 / 新浪财经（AKShare采集）",
       "canonical_url": "https://www.cnindex.com.cn/zh_indices/cni/style/index.html",
@@ -140,7 +140,7 @@
       "interpretation_type": "none",
       "interpretation": null,
       "transform_formula": "国证价值区间收益-国证成长区间收益；5/20交易日",
-      "revision_id": "close-repair-2212"
+      "revision_id": "daily"
     },
     {
       "indicator_id": "M1-A12",
@@ -156,7 +156,7 @@
       "yoy_period": null,
       "published_at": null,
       "available_at": "2026-12-08T15:05:00+08:00",
-      "retrieved_at": "2026-12-08T22:13:37+08:00",
+      "retrieved_at": "2026-12-09T04:45:41+08:00",
       "source_tier": "E3",
       "publisher": "新浪财经指数行情（AKShare采集）",
       "canonical_url": "https://finance.sina.com.cn/stock/",
@@ -167,7 +167,7 @@
       "interpretation_type": "risk",
       "interpretation": "北证5020日实现波动率达到73.7%。",
       "transform_formula": "日收益标准差×sqrt(252)",
-      "revision_id": "close-repair-2212"
+      "revision_id": "daily"
     },
     {
       "indicator_id": "M1-A13",
@@ -183,7 +183,7 @@
       "yoy_period": null,
       "published_at": null,
       "available_at": "2026-12-08T15:05:00+08:00",
-      "retrieved_at": "2026-12-08T22:13:37+08:00",
+      "retrieved_at": "2026-12-09T04:45:41+08:00",
       "source_tier": "E3",
       "publisher": "新浪财经指数行情（AKShare采集）",
       "canonical_url": "https://finance.sina.com.cn/stock/",
@@ -194,7 +194,7 @@
       "interpretation_type": "risk",
       "interpretation": "北证50ATR升至5.42%，单日波动压力偏高。",
       "transform_formula": "14日真实波幅均值/最新收盘",
-      "revision_id": "close-repair-2212"
+      "revision_id": "daily"
     },
     {
       "indicator_id": "M1-A14",
@@ -210,7 +210,7 @@
       "yoy_period": null,
       "published_at": null,
       "available_at": "2026-12-08T15:05:00+08:00",
-      "retrieved_at": "2026-12-08T22:13:37+08:00",
+      "retrieved_at": "2026-12-09T04:45:41+08:00",
       "source_tier": "E3",
       "publisher": "新浪财经指数行情（AKShare采集）",
       "canonical_url": "https://finance.sina.com.cn/stock/",
@@ -221,7 +221,7 @@
       "interpretation_type": "risk",
       "interpretation": "北证5020日最大回撤-18.5%。",
       "transform_formula": "窗口内收盘价/此前峰值-1；20/60交易日",
-      "revision_id": "close-repair-2212"
+      "revision_id": "daily"
     },
     {
       "indicator_id": "M1-A10/11",
@@ -237,7 +237,7 @@
       "yoy_period": null,
       "published_at": null,
       "available_at": "2026-12-08T15:10:00+08:00",
-      "retrieved_at": "2026-12-08T22:13:37+08:00",
+      "retrieved_at": "2026-12-09T04:45:41+08:00",
       "source_tier": "E3",
       "publisher": "腾讯证券全市场行情（AKShare采集）",
       "canonical_url": "https://gu.qq.com/",
@@ -248,7 +248,7 @@
       "interpretation_type": "none",
       "interpretation": null,
       "transform_formula": "当日成交额降序前50/100之和÷有效A股成交额总和；含沪深京可得证券",
-      "revision_id": "close-repair-2212"
+      "revision_id": "daily"
     },
     {
       "indicator_id": "M1-A15/16",
@@ -264,7 +264,7 @@
       "yoy_period": null,
       "published_at": "2026-12-07T18:00:00+08:00",
       "available_at": "2026-12-07T18:00:00+08:00",
-      "retrieved_at": "2026-12-08T22:13:37+08:00",
+      "retrieved_at": "2026-12-09T04:45:41+08:00",
       "source_tier": "E1",
       "publisher": "上海证券交易所 / 深圳证券交易所",
       "canonical_url": "https://www.sse.com.cn/market/othersdata/margin/; https://www.szse.cn/disclosure/margin/index.html",
@@ -275,7 +275,7 @@
       "interpretation_type": "none",
       "interpretation": null,
       "transform_formula": "沪深融资余额求和；沪深融资买入额/当日沪深股票成交额",
-      "revision_id": "close-repair-2212"
+      "revision_id": "daily"
     },
     {
       "indicator_id": "M1-A17/18",
@@ -291,7 +291,7 @@
       "yoy_period": null,
       "published_at": "2026-12-08T18:00:00+08:00",
       "available_at": "2026-12-08T18:00:00+08:00",
-      "retrieved_at": "2026-12-08T22:13:37+08:00",
+      "retrieved_at": "2026-12-09T04:45:41+08:00",
       "source_tier": "E1",
       "publisher": "上海证券交易所",
       "canonical_url": "https://www.sse.com.cn/market/funddata/volumn/etfvolumn/",
@@ -302,7 +302,7 @@
       "interpretation_type": "none",
       "interpretation": null,
       "transform_formula": "941只上交所ETF基金份额求和/1e8",
-      "revision_id": "close-repair-2212"
+      "revision_id": "daily"
     },
     {
       "indicator_id": "M1-B01/02",
@@ -318,7 +318,7 @@
       "yoy_period": null,
       "published_at": null,
       "available_at": "2026-12-08T16:20:00+08:00",
-      "retrieved_at": "2026-12-08T22:13:37+08:00",
+      "retrieved_at": "2026-12-09T04:45:41+08:00",
       "source_tier": "E3",
       "publisher": "东方财富（AKShare采集）",
       "canonical_url": "https://data.eastmoney.com/hsgt/index.html",
@@ -329,7 +329,7 @@
       "interpretation_type": "none",
       "interpretation": null,
       "transform_formula": "港股通沪+港股通深成交净买额；接口换算为亿元",
-      "revision_id": "close-repair-2212"
+      "revision_id": "daily"
     },
     {
       "indicator_id": "M1-C01",
@@ -345,7 +345,7 @@
       "yoy_period": "2025-12-07",
       "published_at": null,
       "available_at": "2026-12-07T00:00:00",
-      "retrieved_at": "2026-12-08T22:13:37+08:00",
+      "retrieved_at": "2026-12-09T04:45:41+08:00",
       "source_tier": "E1",
       "publisher": "Federal Reserve Bank of St. Louis (FRED)",
       "canonical_url": "https://fred.stlouisfed.org/series/SP500; https://fred.stlouisfed.org/series/NASDAQCOM",
@@ -356,7 +356,7 @@
       "interpretation_type": "none",
       "interpretation": null,
       "transform_formula": "相邻有效交易日收盘价涨跌幅；同比为较一年前最近有效日",
-      "revision_id": "close-repair-2212"
+      "revision_id": "daily"
     },
     {
       "indicator_id": "M1-C02",
@@ -372,7 +372,7 @@
       "yoy_period": "2025-12-07",
       "published_at": null,
       "available_at": "2026-12-07T00:00:00",
-      "retrieved_at": "2026-12-08T22:13:37+08:00",
+      "retrieved_at": "2026-12-09T04:45:41+08:00",
       "source_tier": "E1",
       "publisher": "Nasdaq / FRED",
       "canonical_url": "https://fred.stlouisfed.org/series/NASDAQSOX; https://fred.stlouisfed.org/series/NASDAQNQROBO",
@@ -383,7 +383,7 @@
       "interpretation_type": "none",
       "interpretation": null,
       "transform_formula": "相邻有效日与5个有效交易日前收益；机器人指数为Nasdaq CTA AI & Robotics代理",
-      "revision_id": "close-repair-2212"
+      "revision_id": "daily"
     },
     {
       "indicator_id": "M1-C03",
@@ -399,7 +399,7 @@
       "yoy_period": "2025-12-08",
       "published_at": null,
       "available_at": "2026-12-08T00:00:00",
-      "retrieved_at": "2026-12-08T22:13:37+08:00",
+      "retrieved_at": "2026-12-09T04:45:41+08:00",
       "source_tier": "E1",
       "publisher": "Federal Reserve Bank of St. Louis (FRED)",
       "canonical_url": "https://fred.stlouisfed.org/series/NIKKEI225",
@@ -410,7 +410,7 @@
       "interpretation_type": "none",
       "interpretation": null,
       "transform_formula": "相邻有效交易日收盘价涨跌幅",
-      "revision_id": "close-repair-2212"
+      "revision_id": "daily"
     },
     {
       "indicator_id": "M1-C04",
@@ -426,7 +426,7 @@
       "yoy_period": "2025-12-07",
       "published_at": null,
       "available_at": "2026-12-07T00:00:00",
-      "retrieved_at": "2026-12-08T22:13:37+08:00",
+      "retrieved_at": "2026-12-09T04:45:41+08:00",
       "source_tier": "E1",
       "publisher": "Nasdaq / FRED",
       "canonical_url": "https://fred.stlouisfed.org/series/NASDAQNQKR; https://fred.stlouisfed.org/series/NASDAQNQKR10",
@@ -437,23 +437,23 @@
       "interpretation_type": "none",
       "interpretation": null,
       "transform_formula": "韩国综合与科技参考指数；不是KOSPI官方收盘，待接入需密钥的KRX OPEN API后替换",
-      "revision_id": "close-repair-2212"
+      "revision_id": "daily"
     },
     {
       "indicator_id": "M1-C05",
       "indicator_name": "VIX",
       "module": "市场环境",
       "frequency": "daily",
-      "value": 21.67,
+      "value": 23.26,
       "unit": "点",
-      "period": "2026-12-04",
-      "previous_value": 18.46,
-      "previous_period": "2026-12-03",
-      "yoy_value": "+5.89点 / +37.3%",
-      "yoy_period": "2025-12-04",
+      "period": "2026-12-07",
+      "previous_value": 21.67,
+      "previous_period": "2026-12-04",
+      "yoy_value": "+7.85点 / +50.9%",
+      "yoy_period": "2025-12-07",
       "published_at": null,
-      "available_at": "2026-12-04T00:00:00",
-      "retrieved_at": "2026-12-08T22:13:37+08:00",
+      "available_at": "2026-12-07T00:00:00",
+      "retrieved_at": "2026-12-09T04:45:41+08:00",
       "source_tier": "E1",
       "publisher": "Federal Reserve Bank of St. Louis (FRED)",
       "canonical_url": "https://fred.stlouisfed.org/series/VIXCLS",
@@ -461,10 +461,10 @@
       "confidence": 0.96,
       "coverage": 1.0,
       "freshness": 0.85,
-      "interpretation_type": "none",
-      "interpretation": null,
+      "interpretation_type": "watch",
+      "interpretation": "VIX进入观察区间。",
       "transform_formula": "CBOE VIX日收盘，经FRED分发",
-      "revision_id": "close-repair-2212"
+      "revision_id": "daily"
     },
     {
       "indicator_id": "M1-C06",
@@ -480,7 +480,7 @@
       "yoy_period": null,
       "published_at": null,
       "available_at": "2026-12-04T00:00:00",
-      "retrieved_at": "2026-12-08T22:13:37+08:00",
+      "retrieved_at": "2026-12-09T04:45:41+08:00",
       "source_tier": "E1",
       "publisher": "U.S. Treasury / Federal Reserve Bank of St. Louis (FRED)",
       "canonical_url": "https://fred.stlouisfed.org/series/DGS2; https://fred.stlouisfed.org/series/DGS10; https://fred.stlouisfed.org/series/DFII10",
@@ -491,7 +491,7 @@
       "interpretation_type": "watch",
       "interpretation": "美国10年实际利率偏高，对长久期成长估值形成压力。",
       "transform_formula": "美国财政部常期限收益率与TIPS实际收益率",
-      "revision_id": "close-repair-2212"
+      "revision_id": "daily"
     },
     {
       "indicator_id": "M1-C07",
@@ -507,7 +507,7 @@
       "yoy_period": "2025-12-04",
       "published_at": null,
       "available_at": "2026-12-04T00:00:00",
-      "retrieved_at": "2026-12-08T22:13:37+08:00",
+      "retrieved_at": "2026-12-09T04:45:41+08:00",
       "source_tier": "E1",
       "publisher": "Federal Reserve Board / FRED",
       "canonical_url": "https://fred.stlouisfed.org/series/DTWEXBGS; https://fred.stlouisfed.org/series/DEXCHUS",
@@ -518,7 +518,7 @@
       "interpretation_type": "none",
       "interpretation": null,
       "transform_formula": "FRED日度观测",
-      "revision_id": "close-repair-2212"
+      "revision_id": "daily"
     },
     {
       "indicator_id": "M1-C08",
@@ -534,7 +534,7 @@
       "yoy_period": "2025-12-01",
       "published_at": null,
       "available_at": "2026-12-01T00:00:00",
-      "retrieved_at": "2026-12-08T22:13:37+08:00",
+      "retrieved_at": "2026-12-09T04:45:41+08:00",
       "source_tier": "E1",
       "publisher": "U.S. Energy Information Administration / FRED",
       "canonical_url": "https://fred.stlouisfed.org/series/DCOILWTICO",
@@ -545,7 +545,7 @@
       "interpretation_type": "watch",
       "interpretation": "油价免费源更新滞后，仅作背景参考。",
       "transform_formula": "相邻有效日涨跌幅",
-      "revision_id": "close-repair-2212"
+      "revision_id": "daily"
     },
     {
       "indicator_id": "M2-A01/03",
@@ -561,7 +561,7 @@
       "yoy_period": null,
       "published_at": "2026-11-30T09:30:00+08:00",
       "available_at": null,
-      "retrieved_at": "2026-12-08T22:13:37+08:00",
+      "retrieved_at": "2026-12-09T04:45:41+08:00",
       "source_tier": "E1",
       "publisher": "国家统计局",
       "canonical_url": "https://www.stats.gov.cn/sj/zxfbhjd/202607/t20260731_1964252.html",
@@ -572,7 +572,7 @@
       "interpretation_type": "risk",
       "interpretation": "制造业和非制造业PMI均低于50，景气同步回落。",
       "transform_formula": "官方指数；变化为较上月百分点",
-      "revision_id": "close-repair-2212"
+      "revision_id": "daily"
     },
     {
       "indicator_id": "M2-B01/02",
@@ -587,8 +587,8 @@
       "yoy_value": "M1 +4.4%；M2 +7.1%（官方同比）",
       "yoy_period": "2026年10月份",
       "published_at": null,
-      "available_at": "2026-12-08T22:13:37+08:00",
-      "retrieved_at": "2026-12-08T22:13:37+08:00",
+      "available_at": "2026-12-09T04:45:41+08:00",
+      "retrieved_at": "2026-12-09T04:45:41+08:00",
       "source_tier": "E3",
       "publisher": "东方财富经济数据库（人民银行口径汇编）",
       "canonical_url": "https://data.eastmoney.com/cjsj/hbgyl.html",
@@ -599,7 +599,7 @@
       "interpretation_type": "none",
       "interpretation": null,
       "transform_formula": "M1同比-M2同比",
-      "revision_id": "close-repair-2212"
+      "revision_id": "daily"
     },
     {
       "indicator_id": "M2-B10",
@@ -614,8 +614,8 @@
       "yoy_value": null,
       "yoy_period": null,
       "published_at": null,
-      "available_at": "2026-12-08T22:13:37+08:00",
-      "retrieved_at": "2026-12-08T22:13:37+08:00",
+      "available_at": "2026-12-09T04:45:41+08:00",
+      "retrieved_at": "2026-12-09T04:45:41+08:00",
       "source_tier": "E3",
       "publisher": "东方财富经济数据库（AKShare采集）",
       "canonical_url": "https://data.eastmoney.com/cjsj/zmgzsyl.html",
@@ -626,7 +626,7 @@
       "interpretation_type": "none",
       "interpretation": null,
       "transform_formula": "10Y-2Y，以基点表示",
-      "revision_id": "close-repair-2212"
+      "revision_id": "daily"
     },
     {
       "indicator_id": "M2-A08",
@@ -641,8 +641,8 @@
       "yoy_value": "CPI +0.7%；PPI +5.7%（官方同比口径）",
       "yoy_period": "2026年10月份",
       "published_at": null,
-      "available_at": "2026-12-08T22:13:37+08:00",
-      "retrieved_at": "2026-12-08T22:13:37+08:00",
+      "available_at": "2026-12-09T04:45:41+08:00",
+      "retrieved_at": "2026-12-09T04:45:41+08:00",
       "source_tier": "E3",
       "publisher": "东方财富经济数据库（国家统计局口径汇编）",
       "canonical_url": "https://data.eastmoney.com/cjsj/cpi.html; https://data.eastmoney.com/cjsj/ppi.html",
@@ -653,7 +653,7 @@
       "interpretation_type": "none",
       "interpretation": null,
       "transform_formula": "官方口径经第三方结构化传输",
-      "revision_id": "close-repair-2212"
+      "revision_id": "daily"
     },
     {
       "indicator_id": "M2-A04/06",
@@ -668,8 +668,8 @@
       "yoy_value": "工业+4.8%；投资-8.1%；社零+0.4%（官方同比）",
       "yoy_period": "2026年10月",
       "published_at": null,
-      "available_at": "2026-12-08T22:13:37+08:00",
-      "retrieved_at": "2026-12-08T22:13:37+08:00",
+      "available_at": "2026-12-09T04:45:41+08:00",
+      "retrieved_at": "2026-12-09T04:45:41+08:00",
       "source_tier": "E1",
       "publisher": "国家统计局",
       "canonical_url": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/monthData",
@@ -680,7 +680,7 @@
       "interpretation_type": "watch",
       "interpretation": "固定资产投资累计同比为负，关注投资拖累能否收窄。",
       "transform_formula": "国家统计局月度数据接口；投资为不含农户累计同比",
-      "revision_id": "close-repair-2212"
+      "revision_id": "daily"
     },
     {
       "indicator_id": "M2-B07",
@@ -695,8 +695,8 @@
       "yoy_value": null,
       "yoy_period": null,
       "published_at": null,
-      "available_at": "2026-12-08T22:13:37+08:00",
-      "retrieved_at": "2026-12-08T22:13:37+08:00",
+      "available_at": "2026-12-09T04:45:41+08:00",
+      "retrieved_at": "2026-12-09T04:45:41+08:00",
       "source_tier": "E3",
       "publisher": "全国银行间同业拆借中心口径 / 东方财富传输",
       "canonical_url": "https://www.chinamoney.com.cn/chinese/bklpr/",
@@ -707,7 +707,7 @@
       "interpretation_type": "none",
       "interpretation": null,
       "transform_formula": "LPR发布值；第三方接口传输",
-      "revision_id": "close-repair-2212"
+      "revision_id": "daily"
     },
     {
       "indicator_id": "M2-B09",
@@ -722,8 +722,8 @@
       "yoy_value": null,
       "yoy_period": null,
       "published_at": null,
-      "available_at": "2026-12-08T22:13:37+08:00",
-      "retrieved_at": "2026-12-08T22:13:37+08:00",
+      "available_at": "2026-12-09T04:45:41+08:00",
+      "retrieved_at": "2026-12-09T04:45:41+08:00",
       "source_tier": "E3",
       "publisher": "Shibor口径 / 金十结构化传输",
       "canonical_url": "https://www.shibor.org/; https://datacenter.jin10.com/reportType/dc_shibor",
@@ -734,23 +734,23 @@
       "interpretation_type": "none",
       "interpretation": null,
       "transform_formula": "Shibor发布值；第三方结构化传输",
-      "revision_id": "close-repair-2212"
+      "revision_id": "daily"
     },
     {
       "indicator_id": "M6-B02",
       "indicator_name": "美国信用与金融压力",
       "module": "重点风险",
       "frequency": "daily/weekly",
-      "value": "高收益债OAS 3.55%；NFCI -0.407；STLFSI4 -0.143",
+      "value": "高收益债OAS 3.63%；NFCI -0.407；STLFSI4 -0.143",
       "unit": null,
-      "period": "2026-12-04",
-      "previous_value": "OAS 3.48%；NFCI -0.420；STLFSI4 -0.069",
-      "previous_period": "2026-12-03",
-      "yoy_value": "OAS +0.67pct",
-      "yoy_period": "2025-12-04",
+      "period": "2026-12-07",
+      "previous_value": "OAS 3.55%；NFCI -0.420；STLFSI4 -0.069",
+      "previous_period": "2026-12-04",
+      "yoy_value": "OAS +0.78pct",
+      "yoy_period": "2025-12-07",
       "published_at": null,
-      "available_at": "2026-12-08T22:13:37+08:00",
-      "retrieved_at": "2026-12-08T22:13:37+08:00",
+      "available_at": "2026-12-09T04:45:41+08:00",
+      "retrieved_at": "2026-12-09T04:45:41+08:00",
       "source_tier": "E1",
       "publisher": "ICE BofA / Chicago Fed / St. Louis Fed（FRED）",
       "canonical_url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2; https://fred.stlouisfed.org/series/NFCI; https://fred.stlouisfed.org/series/STLFSI4",
@@ -761,14 +761,14 @@
       "interpretation_type": "none",
       "interpretation": null,
       "transform_formula": "硬阈值v1：OAS>=5%、NFCI>=0.25或STLFSI4>=1触发；周频指标不前填成日频",
-      "revision_id": "close-repair-2212"
+      "revision_id": "daily"
     },
     {
       "indicator_id": "M3-A01/03",
-      "indicator_name": "行业RPS排名（83行业）",
+      "indicator_name": "行业RPS排名（90行业）",
       "module": "行业主题与海外映射",
       "frequency": "daily",
-      "value": "黑色家电 RPS20 100（5/60日100/100）；保险 RPS20 99（5/60日35/93）；白酒 RPS20 98（5/60日99/98）；银行 RPS20 96（5/60日53/99）；港口航运 RPS20 95（5/60日72/89）",
+      "value": "黑色家电 RPS20 100（5/60日100/100）；保险 RPS20 99（5/60日33/92）；白酒 RPS20 98（5/60日99/98）；银行 RPS20 97（5/60日50/99）；港口航运 RPS20 96（5/60日72/89）",
       "unit": null,
       "period": "2026-12-08",
       "previous_value": null,
@@ -777,18 +777,18 @@
       "yoy_period": null,
       "published_at": null,
       "available_at": "2026-12-08T15:10:00+08:00",
-      "retrieved_at": "2026-12-08T22:13:37+08:00",
+      "retrieved_at": "2026-12-09T04:45:41+08:00",
       "source_tier": "E3",
       "publisher": "同花顺行业指数（AKShare采集）",
       "canonical_url": "https://q.10jqka.com.cn/thshy/",
       "field_name": "行业指数close",
       "confidence": 0.74,
-      "coverage": 0.9222222222222223,
+      "coverage": 1.0,
       "freshness": 1.0,
       "interpretation_type": "opportunity",
       "interpretation": "仅作为波段强度候选，需与前瞻景气和拥挤度交叉确认。",
       "transform_formula": "行业5/20/60日收益的横截面百分位",
-      "revision_id": "close-repair-2212"
+      "revision_id": "daily"
     },
     {
       "indicator_id": "M3-A06/07",
@@ -804,18 +804,18 @@
       "yoy_period": null,
       "published_at": null,
       "available_at": "2026-12-08T17:00:00+08:00",
-      "retrieved_at": "2026-12-08T22:13:37+08:00",
+      "retrieved_at": "2026-12-09T04:45:41+08:00",
       "source_tier": "E3",
       "publisher": "同花顺行业指数 / 沪深股票成交额",
       "canonical_url": "https://q.10jqka.com.cn/thshy/",
       "field_name": "行业成交额,全市场成交额",
       "confidence": 0.75,
-      "coverage": 0.9222222222222223,
+      "coverage": 1.0,
       "freshness": 1.0,
       "interpretation_type": "none",
       "interpretation": null,
       "transform_formula": "行业当日成交额/沪深股票成交额；变化项为行业自身成交额/20日均值",
-      "revision_id": "close-repair-2212"
+      "revision_id": "daily"
     },
     {
       "indicator_id": "M3-A08/09",
@@ -831,25 +831,25 @@
       "yoy_period": null,
       "published_at": null,
       "available_at": "2026-12-08T15:10:00+08:00",
-      "retrieved_at": "2026-12-08T22:13:37+08:00",
+      "retrieved_at": "2026-12-09T04:45:41+08:00",
       "source_tier": "E3",
       "publisher": "同花顺行业指数（AKShare采集）",
       "canonical_url": "https://q.10jqka.com.cn/thshy/",
       "field_name": "行业OHLC",
       "confidence": 0.74,
-      "coverage": 0.9222222222222223,
+      "coverage": 1.0,
       "freshness": 1.0,
       "interpretation_type": "risk",
       "interpretation": "高波动行业在机会评分中应降低仓位或等待波动收敛。",
       "transform_formula": "20日收益标准差年化；ATR14/收盘价",
-      "revision_id": "close-repair-2212"
+      "revision_id": "daily"
     },
     {
       "indicator_id": "M3-A10",
       "indicator_name": "行业成交拥挤度",
       "module": "行业主题与海外映射",
       "frequency": "daily",
-      "value": "IT服务 97.0；软件开发 93.6；贵金属 84.4；白酒 81.5；半导体 79.9；其他电子 79.4；饮料制造 78.3；军工电子 78.0",
+      "value": "IT服务 97.3；软件开发 94.1；计算机设备 89.4；贵金属 84.0；白酒 82.3；其他电子 80.4；半导体 80.0；饮料制造 78.7",
       "unit": null,
       "period": "2026-12-08",
       "previous_value": null,
@@ -858,18 +858,18 @@
       "yoy_period": null,
       "published_at": null,
       "available_at": "2026-12-08T17:00:00+08:00",
-      "retrieved_at": "2026-12-08T22:13:37+08:00",
+      "retrieved_at": "2026-12-09T04:45:41+08:00",
       "source_tier": "E3",
       "publisher": "同花顺行业指数 / 沪深股票成交额",
       "canonical_url": "https://q.10jqka.com.cn/thshy/",
       "field_name": "成交占比,成交额/20日均值",
       "confidence": 0.7,
-      "coverage": 0.9222222222222223,
+      "coverage": 1.0,
       "freshness": 1.0,
       "interpretation_type": "none",
       "interpretation": null,
       "transform_formula": "55%成交占比横截面分位+45%成交额/20日均值横截面分位；观察阈值另需双分位>=90且成交/20日均值>=1.8",
-      "revision_id": "close-repair-2212"
+      "revision_id": "daily"
     },
     {
       "indicator_id": "M6-C01",
@@ -884,8 +884,8 @@
       "yoy_value": null,
       "yoy_period": null,
       "published_at": null,
-      "available_at": "2026-12-08T22:13:37+08:00",
-      "retrieved_at": "2026-12-08T22:13:37+08:00",
+      "available_at": "2026-12-09T04:45:41+08:00",
+      "retrieved_at": "2026-12-09T04:45:41+08:00",
       "source_tier": "E3",
       "publisher": "交易所数据与市场活动派生",
       "canonical_url": "local://sentiment/a-share",
@@ -896,7 +896,7 @@
       "interpretation_type": "watch",
       "interpretation": "风险偏好偏高，若继续上升需防范拥挤。",
       "transform_formula": "50%上涨占比+30%涨跌停结构+10%量能+10%融资活跃度；threshold-v1",
-      "revision_id": "close-repair-2212",
+      "revision_id": "daily",
       "component_summary": "上涨占比94.1% · 涨跌停111/9 · 量能0.94×20日均值 · 融资买入占比8.94%"
     },
     {
@@ -904,16 +904,16 @@
       "indicator_name": "美股情绪温度",
       "module": "跨市场情绪",
       "frequency": "daily",
-      "value": "55/100 · 中性",
+      "value": "53/100 · 中性",
       "unit": null,
       "period": "2026-12-07",
-      "previous_value": "57/100",
+      "previous_value": "51/100",
       "previous_period": "2026-12-04",
       "yoy_value": null,
       "yoy_period": null,
       "published_at": null,
-      "available_at": "2026-12-08T22:13:37+08:00",
-      "retrieved_at": "2026-12-08T22:13:37+08:00",
+      "available_at": "2026-12-09T04:45:41+08:00",
+      "retrieved_at": "2026-12-09T04:45:41+08:00",
       "source_tier": "E1",
       "publisher": "Cboe / FRED",
       "canonical_url": "https://www.cboe.com/us/options/market_statistics/daily/; https://fred.stlouisfed.org/series/VIXCLS",
@@ -924,8 +924,8 @@
       "interpretation_type": "none",
       "interpretation": null,
       "transform_formula": "40%VIX逆向分+40%股票期权Put/Call逆向分+20%标普/纳指日动量；threshold-v1",
-      "revision_id": "close-repair-2212",
-      "component_summary": "VIX 21.67 · 股票期权Put/Call 0.60 · 标普/纳指日动量 -1.02%/-1.49%"
+      "revision_id": "daily",
+      "component_summary": "VIX 23.26 · 股票期权Put/Call 0.60 · 标普/纳指日动量 -1.02%/-1.49%"
     },
     {
       "indicator_id": "M6-C03",
@@ -940,8 +940,8 @@
       "yoy_value": null,
       "yoy_period": null,
       "published_at": null,
-      "available_at": "2026-12-08T22:13:37+08:00",
-      "retrieved_at": "2026-12-08T22:13:37+08:00",
+      "available_at": "2026-12-09T04:45:41+08:00",
+      "retrieved_at": "2026-12-09T04:45:41+08:00",
       "source_tier": "E3",
       "publisher": "FRED / 东方财富互联互通汇编",
       "canonical_url": "https://fred.stlouisfed.org/series/NIKKEI225; https://data.eastmoney.com/hsgt/index.html",
@@ -952,7 +952,7 @@
       "interpretation_type": "watch",
       "interpretation": "风险偏好偏高，若继续上升需防范拥挤。",
       "transform_formula": "60%日经日动量+40%南向成交净买额标准分；韩国与VHSI缺失；threshold-v1",
-      "revision_id": "close-repair-2212",
+      "revision_id": "daily",
       "component_summary": "日经225日动量 +0.65% · 南向成交净买额 +98.31亿元"
     },
     {
@@ -962,14 +962,14 @@
       "frequency": "daily",
       "value": "21/100 · 偏悲观",
       "unit": null,
-      "period": "2026-12-04",
-      "previous_value": "24/100",
-      "previous_period": "2026-12-03",
-      "yoy_value": "+81bp",
-      "yoy_period": "2025-12-04",
+      "period": "2026-12-07",
+      "previous_value": "20/100",
+      "previous_period": "2026-12-04",
+      "yoy_value": "+84bp",
+      "yoy_period": "2025-12-05",
       "published_at": null,
-      "available_at": "2026-12-04T00:00:00",
-      "retrieved_at": "2026-12-08T22:13:37+08:00",
+      "available_at": "2026-12-07T00:00:00",
+      "retrieved_at": "2026-12-09T04:45:41+08:00",
       "source_tier": "E1",
       "publisher": "ICE BofA / FRED",
       "canonical_url": "https://fred.stlouisfed.org/series/BAMLHE00EHYIOAS; https://fred.stlouisfed.org/series/NASDAQNQEURO50",
@@ -980,8 +980,8 @@
       "interpretation_type": "watch",
       "interpretation": "风险偏好偏弱，需等待价格和广度止跌确认。",
       "transform_formula": "80%欧元高收益债OAS三年历史分位逆向分+20%NASDAQ Euro 50日动量；低利差=高乐观；threshold-v1",
-      "revision_id": "close-repair-2212",
-      "component_summary": "欧元高收益债利差 3.57% · 三年低位85.5%分位 · NASDAQ Euro 50日动量 -0.23%"
+      "revision_id": "daily",
+      "component_summary": "欧元高收益债利差 3.57% · 三年低位85.6%分位 · NASDAQ Euro 50日动量 -0.23%"
     }
   ],
   "opportunities": [],
@@ -996,7 +996,7 @@
       "evidence": [
         "RPS 5/20/60日 100/100/100",
         "20日收益 +9.0% · 成交/20日均值 2.04倍",
-        "拥挤度 74 · ATR 4.0%"
+        "拥挤度 75 · ATR 4.0%"
       ],
       "confirmation_conditions": "下个交易日仍居RPS20前30%，成交额不低于20日均值，且回撤不扩大。",
       "invalidation_conditions": "RPS20跌破70、回撤超过12%，或拥挤度升至90以上。",
@@ -1006,7 +1006,7 @@
       "rank": 2,
       "industry_name": "白酒",
       "opportunity_type": "强势延续观察",
-      "adjusted_score": 93.2,
+      "adjusted_score": 93.1,
       "status": "待确认",
       "market_data_date": "2026-12-08",
       "evidence": [
@@ -1022,11 +1022,11 @@
       "rank": 3,
       "industry_name": "银行",
       "opportunity_type": "强势延续观察",
-      "adjusted_score": 82.8,
+      "adjusted_score": 82.3,
       "status": "待确认",
       "market_data_date": "2026-12-08",
       "evidence": [
-        "RPS 5/20/60日 53/96/99",
+        "RPS 5/20/60日 50/97/99",
         "20日收益 +0.5% · 成交/20日均值 0.96倍",
         "拥挤度 77 · ATR 1.5%"
       ],
@@ -1074,15 +1074,15 @@
     {
       "risk_type": "stress",
       "name": "全球波动",
-      "status": "未触发",
-      "interpretation": "VIX最新21.67，低于压力阈值。",
-      "tone": "positive"
+      "status": "观察",
+      "interpretation": "VIX进入观察区间。",
+      "tone": "warning"
     },
     {
       "risk_type": "stress",
       "name": "信用与金融压力",
       "status": "未触发",
-      "interpretation": "最新值：高收益债OAS 3.55%；NFCI -0.407；STLFSI4 -0.143",
+      "interpretation": "最新值：高收益债OAS 3.63%；NFCI -0.407；STLFSI4 -0.143",
       "tone": "positive"
     },
     {
@@ -1097,6 +1097,21 @@
   "major_news": [
     {
       "category": "地缘与能源",
+      "headline": "也门胡塞武装威胁袭击沙特利雅得王国中心大厦",
+      "summary": "【也门胡塞武装威胁袭击沙特利雅得王国中心大厦】胡塞武装军事发言人叶海亚·萨雷亚当天通过该组织控制的马西拉电视台发表声明，警告相关人员撤离王国中心大厦，并称该建筑已成为胡塞武装的“合法打击目标”。",
+      "published_at": "2026-12-09T02:13:32+08:00",
+      "time_basis": "媒体发布时间",
+      "source_name": "东方财富全球财经快讯",
+      "source_url": "https://finance.eastmoney.com/a/202612093950457310.html",
+      "source_type": "media_monitoring",
+      "impact_level": "high",
+      "tone": "danger",
+      "affected_assets": "原油 / 航运 / 全球风险资产",
+      "market_impact": "关注原油风险溢价、航运绕行与全球风险偏好是否同步变化。",
+      "retrieved_at": "2026-12-09T04:45:41+08:00"
+    },
+    {
+      "category": "地缘与能源",
       "headline": "沙特主导的联军称沙特一天然气站遭胡塞武装袭击",
       "summary": "【沙特主导的联军称沙特一天然气站遭胡塞武装袭击】沙特阿拉伯主导的多国联军发言人图尔基·马利基12月8日下午在社交媒体上发文说，沙特西南部城市海米斯穆谢特的一座天然气站当天遭到也门胡塞武装无人机袭击。据初步统计，袭击造成4人受伤。",
       "published_at": "2026-12-08T21:47:02+08:00",
@@ -1108,7 +1123,52 @@
       "tone": "danger",
       "affected_assets": "原油 / 航运 / 全球风险资产",
       "market_impact": "关注原油风险溢价、航运绕行与全球风险偏好是否同步变化。",
-      "retrieved_at": "2026-12-08T22:13:37+08:00"
+      "retrieved_at": "2026-12-09T04:45:41+08:00"
+    },
+    {
+      "category": "主要央行",
+      "headline": "SOFR期权头寸押注2027年底前美联储多次降息",
+      "summary": "【SOFR期权头寸押注2027年底前美联储多次降息】在担保隔夜融资利率（SOFR）期权市场，周二迄今最引人注目的交易是一笔大额买单。该交易通过买入2027年12月到期的看涨期权价差来押注上行保护，其目标是美联储在明年年底前将利率降至2.5%左右。一位美国交易员表示，当日内共买入50,000手2027年12月到期的SOFR 96.5097.50 看涨期权价差，同时卖出2027年12月94.7594.50看跌期权价差，成交水平在2.75至3之间。上述看涨期权行权价的未平仓合约分…",
+      "published_at": "2026-12-09T03:01:40+08:00",
+      "time_basis": "媒体发布时间",
+      "source_name": "东方财富全球财经快讯",
+      "source_url": "https://finance.eastmoney.com/a/202612093950460311.html",
+      "source_type": "media_monitoring",
+      "impact_level": "medium",
+      "tone": "warning",
+      "affected_assets": "全球利率 / 成长估值 / 汇率",
+      "market_impact": "关注政策路径是否改变实际利率和成长资产估值。",
+      "retrieved_at": "2026-12-09T04:45:41+08:00"
+    },
+    {
+      "category": "地缘与能源",
+      "headline": "伊朗称两艘油轮在霍尔木兹海峡以东发生爆炸",
+      "summary": "【伊朗称两艘油轮在霍尔木兹海峡以东发生爆炸】当地时间12月8日晚，伊朗伊斯兰革命卫队海军表示，在过去几个小时内，两艘油轮在霍尔木兹海峡以东海域触雷并发生爆炸和起火。这两艘油轮在美军战机的空中掩护和保护下，试图经由霍尔木兹海峡内一条未经授权的南部航线航行，途中触碰了水雷。目前船只被迫停航，滞留在该海域。",
+      "published_at": "2026-12-09T01:57:49+08:00",
+      "time_basis": "媒体发布时间",
+      "source_name": "东方财富全球财经快讯",
+      "source_url": "https://finance.eastmoney.com/a/202612093950453854.html",
+      "source_type": "media_monitoring",
+      "impact_level": "medium",
+      "tone": "warning",
+      "affected_assets": "原油 / 航运 / 全球风险资产",
+      "market_impact": "关注原油风险溢价、航运绕行与全球风险偏好是否同步变化。",
+      "retrieved_at": "2026-12-09T04:45:41+08:00"
+    },
+    {
+      "category": "主要央行",
+      "headline": "交易员不再完全预期欧洲央行将在2027年底前加息50个基点",
+      "summary": "交易员不再完全预期欧洲央行将在2027年底前加息50个基点。",
+      "published_at": "2026-12-09T00:24:07+08:00",
+      "time_basis": "媒体发布时间",
+      "source_name": "东方财富全球财经快讯",
+      "source_url": "https://finance.eastmoney.com/a/202612093950445732.html",
+      "source_type": "media_monitoring",
+      "impact_level": "medium",
+      "tone": "warning",
+      "affected_assets": "全球利率 / 成长估值 / 汇率",
+      "market_impact": "关注政策路径是否改变实际利率和成长资产估值。",
+      "retrieved_at": "2026-12-09T04:45:41+08:00"
     },
     {
       "category": "主要央行",
@@ -1123,112 +1183,52 @@
       "tone": "warning",
       "affected_assets": "全球利率 / 成长估值 / 汇率",
       "market_impact": "关注政策路径是否改变实际利率和成长资产估值。",
-      "retrieved_at": "2026-12-08T22:13:37+08:00"
+      "retrieved_at": "2026-12-09T04:45:41+08:00"
     },
     {
       "category": "主要央行",
-      "headline": "Philip R. Lane: Interview with Le Monde",
+      "headline": "The Fed is expected to raise interest rates on Wednesday . How many more hikes could follow in 2027 ?",
       "summary": null,
-      "published_at": "2026-12-08T15:30:00+08:00",
-      "time_basis": "官方发布时间",
-      "source_name": "欧洲央行",
-      "source_url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261208~e1478da05e.en.html",
-      "source_type": "official",
-      "impact_level": "low",
-      "tone": "neutral",
+      "published_at": "2026-12-09T01:15:00+08:00",
+      "time_basis": "GDELT首次监测",
+      "source_name": "cbsnews.com",
+      "source_url": "https://www.cbsnews.com/news/fed-rate-hike-december-2026-economists-2027/",
+      "source_type": "media_monitoring",
+      "impact_level": "medium",
+      "tone": "warning",
       "affected_assets": "全球利率 / 成长估值 / 汇率",
       "market_impact": "关注政策路径是否改变实际利率和成长资产估值。",
-      "retrieved_at": "2026-12-08T22:13:37+08:00"
-    },
-    {
-      "category": "政要发言",
-      "headline": "佩斯科夫：美国总统特使近期不会访俄",
-      "summary": "【佩斯科夫：美国总统特使近期不会访俄】俄罗斯总统新闻秘书佩斯科夫在12月8日的例行简报中对美国政府专机当天先后飞抵莫斯科和圣彼得堡的报道回应称，克里姆林宫不作任何评论。他预计美国总统特使威特科夫和总统女婿库什纳近几天不会访问俄罗斯，对下次接触何时进行也没有确切了解，但必要时此类接触可迅速安排。",
-      "published_at": "2026-12-08T20:01:15+08:00",
-      "time_basis": "媒体发布时间",
-      "source_name": "东方财富全球财经快讯",
-      "source_url": "https://finance.eastmoney.com/a/202612083950246344.html",
-      "source_type": "media_monitoring",
-      "impact_level": "low",
-      "tone": "neutral",
-      "affected_assets": "全球风险资产 / 出口链 / 汇率",
-      "market_impact": "关注关税、制裁或政策措辞是否形成可执行措施。",
-      "retrieved_at": "2026-12-08T22:13:37+08:00"
-    },
-    {
-      "category": "政要发言",
-      "headline": "马克龙：法国确认计划新建8座核反应堆",
-      "summary": "【马克龙：法国确认计划新建8座核反应堆】法国总统马克龙表示，法国确认计划新建8座核反应堆，将于2050年至2060年投入运行。",
-      "published_at": "2026-12-08T19:45:06+08:00",
-      "time_basis": "媒体发布时间",
-      "source_name": "东方财富全球财经快讯",
-      "source_url": "https://finance.eastmoney.com/a/202612083950238944.html",
-      "source_type": "media_monitoring",
-      "impact_level": "low",
-      "tone": "neutral",
-      "affected_assets": "全球风险资产 / 出口链 / 汇率",
-      "market_impact": "关注关税、制裁或政策措辞是否形成可执行措施。",
-      "retrieved_at": "2026-12-08T22:13:37+08:00"
+      "retrieved_at": "2026-12-09T04:45:41+08:00"
     },
     {
       "category": "地缘与能源",
-      "headline": "布伦特原油期货涨幅扩大至1%",
-      "summary": "【布伦特原油期货涨幅扩大至1%】布伦特原油期货涨幅扩大至1%，报90.833美元/桶。",
-      "published_at": "2026-12-08T19:03:15+08:00",
+      "headline": "国际原油期货结算价收涨近1%",
+      "summary": "【国际原油期货结算价收涨近1%】国际原油期货结算价收涨近1%。WTI原油期货1月合约结算价报82.29美元/桶，涨幅0.86%。布伦特原油期货2月合约结算价报90.75美元/桶，涨幅0.96%。",
+      "published_at": "2026-12-09T03:35:59+08:00",
       "time_basis": "媒体发布时间",
       "source_name": "东方财富全球财经快讯",
-      "source_url": "https://finance.eastmoney.com/a/202612083950191222.html",
+      "source_url": "https://finance.eastmoney.com/a/202612093950462545.html",
       "source_type": "media_monitoring",
       "impact_level": "low",
       "tone": "neutral",
       "affected_assets": "原油 / 航运 / 全球风险资产",
       "market_impact": "关注原油风险溢价、航运绕行与全球风险偏好是否同步变化。",
-      "retrieved_at": "2026-12-08T22:13:37+08:00"
-    },
-    {
-      "category": "主要央行",
-      "headline": "韩国央行行长：芯片行业利润最终将惠及整体经济",
-      "summary": "韩国央行行长申铉松表示，芯片行业利润最终将惠及整体经济。",
-      "published_at": "2026-12-08T18:46:41+08:00",
-      "time_basis": "媒体发布时间",
-      "source_name": "东方财富全球财经快讯",
-      "source_url": "https://finance.eastmoney.com/a/202612083950183563.html",
-      "source_type": "media_monitoring",
-      "impact_level": "low",
-      "tone": "neutral",
-      "affected_assets": "全球利率 / 成长估值 / 汇率",
-      "market_impact": "关注政策路径是否改变实际利率和成长资产估值。",
-      "retrieved_at": "2026-12-08T22:13:37+08:00"
+      "retrieved_at": "2026-12-09T04:45:41+08:00"
     },
     {
       "category": "政要发言",
-      "headline": "白宫敦促企业向政府共享网络安全威胁情报",
-      "summary": "【白宫敦促企业向政府共享网络安全威胁情报】据报道，白宫敦促企业向政府共享网络安全威胁情报。",
-      "published_at": "2026-12-08T18:14:00+08:00",
+      "headline": "特朗普将赴佛州海湖庄园度过假期 停留23天创纪录",
+      "summary": "【特朗普将赴佛州海湖庄园度过假期 停留23天创纪录】据报道，特朗普政府官员透露，美国总统特朗普将于当地时间本周六离开白宫，前往佛罗里达州海湖庄园，预计明年1月初才返回华盛顿。此次行程长达23天，将创下特朗普总统任内在该州连续停留时间最长的纪录。",
+      "published_at": "2026-12-09T03:08:36+08:00",
       "time_basis": "媒体发布时间",
       "source_name": "东方财富全球财经快讯",
-      "source_url": "https://finance.eastmoney.com/a/202612083950157435.html",
+      "source_url": "https://finance.eastmoney.com/a/202612093950460780.html",
       "source_type": "media_monitoring",
       "impact_level": "low",
       "tone": "neutral",
       "affected_assets": "全球风险资产 / 出口链 / 汇率",
       "market_impact": "关注关税、制裁或政策措辞是否形成可执行措施。",
-      "retrieved_at": "2026-12-08T22:13:37+08:00"
-    },
-    {
-      "category": "地缘与能源",
-      "headline": "伊朗称一艘油轮在海塞卜港以北海域爆炸起火",
-      "summary": "【伊朗称一艘油轮在海塞卜港以北海域爆炸起火】据央视新闻，当地时间8日，伊朗伊斯兰革命卫队海军表示，当天上午，一艘油轮在海塞卜港以北海域触雷并发生剧烈爆炸和起火。",
-      "published_at": "2026-12-08T17:42:15+08:00",
-      "time_basis": "媒体发布时间",
-      "source_name": "东方财富全球财经快讯",
-      "source_url": "https://finance.eastmoney.com/a/202612083950133698.html",
-      "source_type": "media_monitoring",
-      "impact_level": "low",
-      "tone": "neutral",
-      "affected_assets": "原油 / 航运 / 全球风险资产",
-      "market_impact": "关注原油风险溢价、航运绕行与全球风险偏好是否同步变化。",
-      "retrieved_at": "2026-12-08T22:13:37+08:00"
+      "retrieved_at": "2026-12-09T04:45:41+08:00"
     }
   ],
   "shipping": [
@@ -1246,7 +1246,7 @@
       "interpretation": null,
       "publisher": "IMF PortWatch / UN Global Platform",
       "canonical_url": "https://data-download.imf.org/climatedata/portwatch-chokepoints-indicators.html?portid=chokepoint6",
-      "retrieved_at": "2026-12-08T22:13:37+08:00"
+      "retrieved_at": "2026-12-09T04:45:41+08:00"
     },
     {
       "route_id": "chokepoint4",
@@ -1262,7 +1262,7 @@
       "interpretation": null,
       "publisher": "IMF PortWatch / UN Global Platform",
       "canonical_url": "https://data-download.imf.org/climatedata/portwatch-chokepoints-indicators.html?portid=chokepoint4",
-      "retrieved_at": "2026-12-08T22:13:37+08:00"
+      "retrieved_at": "2026-12-09T04:45:41+08:00"
     },
     {
       "route_id": "chokepoint1",
@@ -1278,7 +1278,7 @@
       "interpretation": null,
       "publisher": "IMF PortWatch / UN Global Platform",
       "canonical_url": "https://data-download.imf.org/climatedata/portwatch-chokepoints-indicators.html?portid=chokepoint1",
-      "retrieved_at": "2026-12-08T22:13:37+08:00"
+      "retrieved_at": "2026-12-09T04:45:41+08:00"
     }
   ],
   "commodities": [
@@ -1298,7 +1298,7 @@
       "interpretation": "跌幅显著，关注供需转弱风险及下游成本改善。",
       "publisher": "新浪财经（AKShare采集）",
       "canonical_url": "https://finance.sina.com.cn/futures/quotes/SC0.shtml",
-      "retrieved_at": "2026-12-08T22:13:37+08:00"
+      "retrieved_at": "2026-12-09T04:45:41+08:00"
     },
     {
       "group": "贵金属",
@@ -1316,7 +1316,7 @@
       "interpretation": null,
       "publisher": "新浪财经（AKShare采集）",
       "canonical_url": "https://finance.sina.com.cn/futures/quotes/AU0.shtml",
-      "retrieved_at": "2026-12-08T22:13:37+08:00"
+      "retrieved_at": "2026-12-09T04:45:41+08:00"
     },
     {
       "group": "贵金属",
@@ -1334,7 +1334,7 @@
       "interpretation": null,
       "publisher": "新浪财经（AKShare采集）",
       "canonical_url": "https://finance.sina.com.cn/futures/quotes/AG0.shtml",
-      "retrieved_at": "2026-12-08T22:13:37+08:00"
+      "retrieved_at": "2026-12-09T04:45:41+08:00"
     },
     {
       "group": "有色金属",
@@ -1352,7 +1352,7 @@
       "interpretation": null,
       "publisher": "新浪财经（AKShare采集）",
       "canonical_url": "https://finance.sina.com.cn/futures/quotes/CU0.shtml",
-      "retrieved_at": "2026-12-08T22:13:37+08:00"
+      "retrieved_at": "2026-12-09T04:45:41+08:00"
     },
     {
       "group": "有色金属",
@@ -1370,7 +1370,7 @@
       "interpretation": "跌幅显著，关注供需转弱风险及下游成本改善。",
       "publisher": "新浪财经（AKShare采集）",
       "canonical_url": "https://finance.sina.com.cn/futures/quotes/AL0.shtml",
-      "retrieved_at": "2026-12-08T22:13:37+08:00"
+      "retrieved_at": "2026-12-09T04:45:41+08:00"
     },
     {
       "group": "有色金属",
@@ -1388,7 +1388,7 @@
       "interpretation": null,
       "publisher": "新浪财经（AKShare采集）",
       "canonical_url": "https://finance.sina.com.cn/futures/quotes/ZN0.shtml",
-      "retrieved_at": "2026-12-08T22:13:37+08:00"
+      "retrieved_at": "2026-12-09T04:45:41+08:00"
     },
     {
       "group": "有色金属",
@@ -1406,7 +1406,7 @@
       "interpretation": null,
       "publisher": "新浪财经（AKShare采集）",
       "canonical_url": "https://finance.sina.com.cn/futures/quotes/NI0.shtml",
-      "retrieved_at": "2026-12-08T22:13:37+08:00"
+      "retrieved_at": "2026-12-09T04:45:41+08:00"
     },
     {
       "group": "有色金属",
@@ -1424,7 +1424,7 @@
       "interpretation": "涨幅显著，关注上游受益与下游成本压力。",
       "publisher": "新浪财经（AKShare采集）",
       "canonical_url": "https://finance.sina.com.cn/futures/quotes/SN0.shtml",
-      "retrieved_at": "2026-12-08T22:13:37+08:00"
+      "retrieved_at": "2026-12-09T04:45:41+08:00"
     },
     {
       "group": "黑色金属",
@@ -1442,7 +1442,7 @@
       "interpretation": null,
       "publisher": "新浪财经（AKShare采集）",
       "canonical_url": "https://finance.sina.com.cn/futures/quotes/I0.shtml",
-      "retrieved_at": "2026-12-08T22:13:37+08:00"
+      "retrieved_at": "2026-12-09T04:45:41+08:00"
     },
     {
       "group": "黑色金属",
@@ -1460,7 +1460,7 @@
       "interpretation": null,
       "publisher": "新浪财经（AKShare采集）",
       "canonical_url": "https://finance.sina.com.cn/futures/quotes/RB0.shtml",
-      "retrieved_at": "2026-12-08T22:13:37+08:00"
+      "retrieved_at": "2026-12-09T04:45:41+08:00"
     },
     {
       "group": "黑色金属",
@@ -1478,7 +1478,7 @@
       "interpretation": null,
       "publisher": "新浪财经（AKShare采集）",
       "canonical_url": "https://finance.sina.com.cn/futures/quotes/HC0.shtml",
-      "retrieved_at": "2026-12-08T22:13:37+08:00"
+      "retrieved_at": "2026-12-09T04:45:41+08:00"
     },
     {
       "group": "黑色金属",
@@ -1496,7 +1496,7 @@
       "interpretation": null,
       "publisher": "新浪财经（AKShare采集）",
       "canonical_url": "https://finance.sina.com.cn/futures/quotes/J0.shtml",
-      "retrieved_at": "2026-12-08T22:13:37+08:00"
+      "retrieved_at": "2026-12-09T04:45:41+08:00"
     },
     {
       "group": "黑色金属",
@@ -1514,7 +1514,7 @@
       "interpretation": null,
       "publisher": "新浪财经（AKShare采集）",
       "canonical_url": "https://finance.sina.com.cn/futures/quotes/JM0.shtml",
-      "retrieved_at": "2026-12-08T22:13:37+08:00"
+      "retrieved_at": "2026-12-09T04:45:41+08:00"
     },
     {
       "group": "新能源材料",
@@ -1532,7 +1532,25 @@
       "interpretation": null,
       "publisher": "新浪财经（AKShare采集）",
       "canonical_url": "https://finance.sina.com.cn/futures/quotes/LC0.shtml",
-      "retrieved_at": "2026-12-08T22:13:37+08:00"
+      "retrieved_at": "2026-12-09T04:45:41+08:00"
+    },
+    {
+      "group": "新能源材料",
+      "symbol": "SI0",
+      "name": "工业硅",
+      "contract": "SI0 主力连续",
+      "price": 8375.0,
+      "unit": "元/吨",
+      "daily_change_pct": 0.54,
+      "weekly_change_pct": -1.76,
+      "previous_close": 8330.0,
+      "period": "2026-12-08",
+      "previous_period": "2026-12-07",
+      "signal": "neutral",
+      "interpretation": null,
+      "publisher": "新浪财经（AKShare采集）",
+      "canonical_url": "https://finance.sina.com.cn/futures/quotes/SI0.shtml",
+      "retrieved_at": "2026-12-09T04:45:41+08:00"
     },
     {
       "group": "新能源材料",
@@ -1550,7 +1568,7 @@
       "interpretation": null,
       "publisher": "新浪财经（AKShare采集）",
       "canonical_url": "https://finance.sina.com.cn/futures/quotes/PS0.shtml",
-      "retrieved_at": "2026-12-08T22:13:37+08:00"
+      "retrieved_at": "2026-12-09T04:45:41+08:00"
     }
   ],
   "capital_flows": {
@@ -1707,8 +1725,8 @@
           "dollar_change_pct_period": "2026-12-04",
           "real_yield_change_pp": 0.11,
           "real_yield_change_pp_period": "2026-12-04",
-          "vix_change_points": -2.14,
-          "vix_change_points_period": "2026-12-04"
+          "vix_change_points": 1.41,
+          "vix_change_points_period": "2026-12-07"
         }
       },
       {
@@ -1742,8 +1760,8 @@
           "dollar_change_pct_period": "2026-12-04",
           "real_yield_change_pp": 0.02,
           "real_yield_change_pp_period": "2026-12-04",
-          "vix_change_points": -14.22,
-          "vix_change_points_period": "2026-12-04"
+          "vix_change_points": -3.36,
+          "vix_change_points_period": "2026-12-07"
         }
       },
       {
@@ -1777,8 +1795,8 @@
           "dollar_change_pct_period": "2026-12-04",
           "real_yield_change_pp": 0.26,
           "real_yield_change_pp_period": "2026-12-04",
-          "vix_change_points": -3.97,
-          "vix_change_points_period": "2026-12-04"
+          "vix_change_points": 3.34,
+          "vix_change_points_period": "2026-12-07"
         }
       }
     ],
@@ -1803,23 +1821,15 @@
   "data_gaps": [
     {
       "indicator_id": "M3-A11",
-      "reason": "行业龙头集中度仅覆盖53/83"
+      "reason": "行业龙头集中度仅覆盖60/90"
     },
     {
       "indicator_id": "M8-GDELT-政要发言",
-      "reason": "免费源采集失败：HTTPError: 429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22White+House%22+OR+%22US+president%22+OR+%22European+Commission+president%22+OR+%22Japan+prime+minister%22+OR+%22South+Korea+president%22%29+%28tariff+OR+sanction+OR+market+OR+economy+OR+trade+OR+oil+OR+%22posted+on+X%22+OR+tweet%29&mode=artlist&maxrecords=30&format=json&startdatetime=20261207021337&enddatetime=20261208141337&sort=HybridRel"
-    },
-    {
-      "indicator_id": "M8-GDELT-主要央行",
-      "reason": "免费源采集失败：HTTPError: 429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22Federal+Reserve%22+OR+ECB+OR+%22Bank+of+Japan%22+OR+%22Bank+of+Korea%22+OR+%22Bank+of+England%22%29+%28%22interest+rate%22+OR+hike+OR+cut+OR+%22monetary+policy%22%29&mode=artlist&maxrecords=30&format=json&startdatetime=20261207021337&enddatetime=20261208141337&sort=HybridRel"
+      "reason": "免费源采集失败：HTTPError: 429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22White+House%22+OR+%22US+president%22+OR+%22European+Commission+president%22+OR+%22Japan+prime+minister%22+OR+%22South+Korea+president%22%29+%28tariff+OR+sanction+OR+market+OR+economy+OR+trade+OR+oil+OR+%22posted+on+X%22+OR+tweet%29&mode=artlist&maxrecords=30&format=json&startdatetime=20261207084541&enddatetime=20261208204541&sort=HybridRel"
     },
     {
       "indicator_id": "M8-GDELT-地缘与能源",
-      "reason": "免费源采集失败：HTTPError: 429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22Strait+of+Hormuz%22+OR+%22Red+Sea%22+OR+%22Bab+el-Mandeb%22+OR+%22Suez+Canal%22+OR+%22Middle+East%22%29+%28attack+OR+war+OR+shipping+OR+vessel+OR+tanker+OR+oil+OR+blockade+OR+closure%29&mode=artlist&maxrecords=30&format=json&startdatetime=20261207021337&enddatetime=20261208141337&sort=HybridRel"
-    },
-    {
-      "indicator_id": "M9-SI0",
-      "reason": "免费源采集失败：ReadTimeout: HTTPSConnectionPool(host='stock2.finance.sina.com.cn', port=443): Read timed out. (read timeout=12.0)"
+      "reason": "免费源采集失败：HTTPError: 429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22Strait+of+Hormuz%22+OR+%22Red+Sea%22+OR+%22Bab+el-Mandeb%22+OR+%22Suez+Canal%22+OR+%22Middle+East%22%29+%28attack+OR+war+OR+shipping+OR+vessel+OR+tanker+OR+oil+OR+blockade+OR+closure%29&mode=artlist&maxrecords=30&format=json&startdatetime=20261207084541&enddatetime=20261208204541&sort=HybridRel"
     },
     {
       "indicator_id": "M2-C02",
@@ -1839,12 +1849,12 @@
     }
   ],
   "run": {
-    "run_id": "free-source-test-2026-12-08-close-repair-2212",
-    "revision_id": "close-repair-2212",
+    "run_id": "free-source-test-2026-12-09-daily",
+    "revision_id": "daily",
     "market_data_date": "2026-12-08",
     "collector": "scripts/collect-free-daily.py",
     "top_call": "宏观景气：制造业和非制造业PMI均低于50，景气同步回落。 当前有3个行业行情线索，均待估值与景气验证。",
     "risk_level": "单组风险观察",
-    "coverage_note": "已发布36项市场指标、9条重大新闻、15项商品行情；行业历史覆盖83类。"
+    "coverage_note": "已发布36项市场指标、9条重大新闻、16项商品行情；行业历史覆盖90类。"
   }
 }
