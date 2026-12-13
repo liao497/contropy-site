@@ -22,6 +22,7 @@ test("daily workflow runs every calendar day with idempotent retries and a closi
   for (const schedule of ["37 21 * * *", "7 22 * * *", "37 22 * * *", "7 23 * * *", "30 8 * * *"]) {
     assert.match(workflow, new RegExp(`cron: "${schedule.replaceAll("*", "\\*")}"`));
   }
+  assert.match(workflow, /timeout-minutes: 40/);
   assert.doesNotMatch(workflow, /--trading-days-only/);
   assert.match(workflow, /snapshot_date.*report_date/);
   assert.match(workflow, /should_run=false/);

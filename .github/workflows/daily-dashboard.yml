@@ -53,7 +53,7 @@ concurrency:
 jobs:
   collect-and-publish:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 40
     steps:
       - uses: actions/checkout@v4
         with:
@@ -223,7 +223,32 @@ jobs:
           fi
           report_date="$(node -p "require('./data/current-snapshot.json').report_date")"
           git commit -m "data: update dashboard for $report_date ($REVISION_ID)"
-          git push
+          candidate_snapshot="$RUNNER_TEMP/candidate-snapshot.json"
+          cp data/current-snapshot.json "$candidate_snapshot"
+          for attempt in 1 2 3; do
+            if git push; then
+              exit 0
+            fi
+            git fetch origin main
+            remote_snapshot="$RUNNER_TEMP/remote-snapshot.json"
+            git show origin/main:data/current-snapshot.json > "$remote_snapshot"
+            read -r remote_date remote_time < <(node -e 'const s = JSON.parse(require("fs").readFileSync(process.argv[1], "utf8")); console.log(s.report_date, Date.parse(s.as_of))' "$remote_snapshot")
+            read -r candidate_date candidate_time < <(node -e 'const s = JSON.parse(require("fs").readFileSync(process.argv[1], "utf8")); console.log(s.report_date, Date.parse(s.as_of))' "$candidate_snapshot")
+            if [[ "$remote_date" > "$candidate_date" ]] || { [ "$remote_date" = "$candidate_date" ] && (( remote_time >= candidate_time )); }; then
+              echo "A same-day or newer snapshot is already on main; skip this older candidate."
+              cp "$remote_snapshot" data/current-snapshot.json
+              exit 0
+            fi
+            git rebase origin/main
+            if ! cmp -s "$candidate_snapshot" data/current-snapshot.json; then
+              echo "Rebase changed the verified snapshot; refusing to publish mixed data." >&2
+              exit 1
+            fi
+            node scripts/validate-snapshot.mjs data/current-snapshot.json "$REPORT_DATE"
+            npm test
+          done
+          echo "Could not publish the verified snapshot after three attempts." >&2
+          exit 1
 
       - name: Resolve the stale-dashboard alert
         if: success() && steps.report_ready.outputs.publish == 'true'
